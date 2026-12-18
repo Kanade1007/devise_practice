@@ -1,0 +1,15 @@
+<h1>マイページ</h1>
+
+<% if notice %>
+  <p style="color: green;"><%= notice %></p>
+<% end %>
+
+<p><strong>名前：</strong><%= @user.name %></p>
+<p><strong>メールアドレス：</strong><%= @user.email %></p>
+
+<div>
+  <%= link_to "トップ画面へ", root_path %>
+</div>
+<div>
+  <%= button_to "ログアウト", destroy_user_session_path, method: :delete %>
+</div>
